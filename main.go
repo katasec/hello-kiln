@@ -104,7 +104,7 @@ func setupOpenAIAgent() *kiln.Agent {
 
 	// Setup config and context
 	config := kiln.Config{
-		Provider:     openai.New(key, openai.ModelGPT54Nano),
+		Provider:     openai.New(key, openai.ModelGPT6Luna),
 		SystemPrompt: "You are a helpful assistant. Keep responses brief.",
 		Tools:        []kiln.Tool{addTool()},
 	}
