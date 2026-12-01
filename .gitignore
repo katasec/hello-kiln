@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Compiled binary. `go build` here leaves one named after the module.
+/hello-kiln
